@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Art Space</string>
+    <string name="japanese_cuisine_at_kl">Japanese cuisine at KL</string>
+    <string name="japanese_cuisine_at_kl_date">11 Oct 2025</string>
+    <string name="in_flight_meal">Satay meal on MHAirlines</string>
+    <string name="in_flight_meal_date">12 Oct 2025</string>
+    <string name="flying_with_MH">I enjoy flying!</string>
+    <string name="flying_with_MH_date">12 Oct 2025</string>
+</resources>
